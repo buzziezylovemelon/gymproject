@@ -400,7 +400,7 @@ function CameraView({
     // 2. Load ONNX Model
     useEffect(() => {
         let isSubscribed = true;
-        ort.env.wasm.wasmPaths = 'https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/';
+        ort.env.wasm.wasmPaths = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.24.3/dist/';
 
         const loadModel = async () => {
             try {
